@@ -1,0 +1,815 @@
+{
+  "cases": [
+    {
+      "actual": [
+        3,
+        97,
+        1,
+        17,
+        2147483648,
+        256,
+        1000000000
+      ],
+      "case": "constants_and_types",
+      "expected": [
+        3,
+        97,
+        1,
+        17,
+        2147483648,
+        256,
+        1000000000
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        0,
+        0,
+        4194304,
+        0
+      ],
+      "case": "flags_mask",
+      "expected": [
+        0,
+        0,
+        4194304,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "blocker",
+        "blocker",
+        "blocker",
+        "blocker",
+        "normal",
+        "normal",
+        "normal"
+      ],
+      "case": "consequences_blocker_matrix",
+      "expected": [
+        "blocker",
+        "blocker",
+        "blocker",
+        "blocker",
+        "normal",
+        "normal",
+        "normal"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temINVALID_FLAG",
+        "tesSUCCESS",
+        "temINVALID_FLAG"
+      ],
+      "case": "preflight_same_set_clear",
+      "expected": [
+        "temINVALID_FLAG",
+        "tesSUCCESS",
+        "temINVALID_FLAG"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temINVALID_FLAG",
+        "temINVALID_FLAG",
+        "temINVALID_FLAG",
+        "temINVALID_FLAG",
+        "tesSUCCESS"
+      ],
+      "case": "preflight_requireauth_conflicts",
+      "expected": [
+        "temINVALID_FLAG",
+        "temINVALID_FLAG",
+        "temINVALID_FLAG",
+        "temINVALID_FLAG",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temINVALID_FLAG",
+        "temINVALID_FLAG",
+        "tesSUCCESS"
+      ],
+      "case": "preflight_dest_conflicts",
+      "expected": [
+        "temINVALID_FLAG",
+        "temINVALID_FLAG",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temINVALID_FLAG",
+        "temINVALID_FLAG",
+        "tesSUCCESS"
+      ],
+      "case": "preflight_disallowxrp_conflicts",
+      "expected": [
+        "temINVALID_FLAG",
+        "temINVALID_FLAG",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temINVALID_FLAG",
+        "temINVALID_FLAG"
+      ],
+      "case": "preflight_conflict_order",
+      "expected": [
+        "temINVALID_FLAG",
+        "temINVALID_FLAG"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tesSUCCESS",
+        "temBAD_TRANSFER_RATE",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "temBAD_TRANSFER_RATE"
+      ],
+      "case": "transfer_rate_bounds",
+      "expected": [
+        "tesSUCCESS",
+        "temBAD_TRANSFER_RATE",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "temBAD_TRANSFER_RATE"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tesSUCCESS",
+        "temBAD_TICK_SIZE",
+        "temBAD_TICK_SIZE",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "temBAD_TICK_SIZE"
+      ],
+      "case": "tick_size_bounds",
+      "expected": [
+        "tesSUCCESS",
+        "temBAD_TICK_SIZE",
+        "temBAD_TICK_SIZE",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "temBAD_TICK_SIZE"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "telBAD_PUBLIC_KEY",
+        "telBAD_PUBLIC_KEY"
+      ],
+      "case": "message_key_validation",
+      "expected": [
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "telBAD_PUBLIC_KEY",
+        "telBAD_PUBLIC_KEY"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "telBAD_DOMAIN"
+      ],
+      "case": "domain_bounds",
+      "expected": [
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "telBAD_DOMAIN"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temMALFORMED",
+        "temMALFORMED",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "case": "nft_minter_preflight_gate",
+      "expected": [
+        "temMALFORMED",
+        "temMALFORMED",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "temBAD_TRANSFER_RATE",
+        "temBAD_TICK_SIZE",
+        "telBAD_PUBLIC_KEY",
+        "telBAD_DOMAIN"
+      ],
+      "case": "preflight_field_order",
+      "expected": [
+        "temBAD_TRANSFER_RATE",
+        "temBAD_TICK_SIZE",
+        "telBAD_PUBLIC_KEY",
+        "telBAD_DOMAIN"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tesSUCCESS",
+        0,
+        "tesSUCCESS",
+        8388608
+      ],
+      "case": "unknown_asf_noop",
+      "expected": [
+        "tesSUCCESS",
+        0,
+        "tesSUCCESS",
+        8388608
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        917504,
+        0
+      ],
+      "case": "legacy_flags_apply",
+      "expected": [
+        917504,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        262144,
+        0
+      ],
+      "case": "asf_legacy_apply_idempotent",
+      "expected": [
+        262144,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecNEED_MASTER_KEY",
+        "tecNO_ALTERNATIVE_KEY",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tecNEED_MASTER_KEY"
+      ],
+      "case": "disable_master_guards",
+      "expected": [
+        "tecNEED_MASTER_KEY",
+        "tecNO_ALTERNATIVE_KEY",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tecNEED_MASTER_KEY"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tesSUCCESS",
+          1048576
+        ],
+        [
+          "tesSUCCESS",
+          0
+        ],
+        [
+          "tesSUCCESS",
+          0
+        ]
+      ],
+      "case": "disable_master_already_and_clear",
+      "expected": [
+        [
+          "tesSUCCESS",
+          1048576
+        ],
+        [
+          "tesSUCCESS",
+          0
+        ],
+        [
+          "tesSUCCESS",
+          0
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        8388608,
+        0
+      ],
+      "case": "default_ripple_set_clear",
+      "expected": [
+        8388608,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecNEED_MASTER_KEY",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tecNEED_MASTER_KEY"
+      ],
+      "case": "nofreeze_master_rule",
+      "expected": [
+        "tecNEED_MASTER_KEY",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tecNEED_MASTER_KEY"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        6291456,
+        6291456,
+        2097152,
+        0
+      ],
+      "case": "globalfreeze_and_nofreeze_clear_block",
+      "expected": [
+        6291456,
+        6291456,
+        2097152,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        true,
+        true,
+        false
+      ],
+      "case": "account_txn_id_field",
+      "expected": [
+        true,
+        true,
+        false
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        0,
+        16777216,
+        0
+      ],
+      "case": "deposit_auth_gate",
+      "expected": [
+        0,
+        16777216,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        {},
+        {
+          "email_hash": 7,
+          "wallet_locator": 9
+        }
+      ],
+      "case": "email_wallet_clearing",
+      "expected": [
+        {},
+        {
+          "email_hash": 7,
+          "wallet_locator": 9
+        }
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        {},
+        true,
+        "x.io"
+      ],
+      "case": "message_domain_clearing",
+      "expected": [
+        {},
+        true,
+        "x.io"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        {
+          "tick_size": 5
+        },
+        {
+          "tick_size": 5
+        },
+        {
+          "tick_size": 5,
+          "transfer_rate": 2000000000
+        },
+        {
+          "transfer_rate": 1500000000
+        },
+        {
+          "transfer_rate": 1500000000
+        },
+        {
+          "tick_size": 3,
+          "transfer_rate": 1500000000
+        }
+      ],
+      "case": "transfer_tick_clearing_semantics",
+      "expected": [
+        {
+          "tick_size": 5
+        },
+        {
+          "tick_size": 5
+        },
+        {
+          "tick_size": 5,
+          "transfer_rate": 2000000000
+        },
+        {
+          "transfer_rate": 1500000000
+        },
+        {
+          "transfer_rate": 1500000000
+        },
+        {
+          "tick_size": 3,
+          "transfer_rate": 1500000000
+        }
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        {},
+        {
+          "nft_minter": "m"
+        },
+        {}
+      ],
+      "case": "nft_minter_apply_gate",
+      "expected": [
+        {},
+        {
+          "nft_minter": "m"
+        },
+        {}
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          67108864,
+          0
+        ],
+        [
+          134217728,
+          0
+        ],
+        [
+          268435456,
+          0
+        ],
+        [
+          536870912,
+          0
+        ]
+      ],
+      "case": "disallow_incoming_gate",
+      "expected": [
+        [
+          67108864,
+          0
+        ],
+        [
+          134217728,
+          0
+        ],
+        [
+          268435456,
+          0
+        ],
+        [
+          536870912,
+          0
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        0,
+        1073741824,
+        0
+      ],
+      "case": "locking_tokenescrow_gate",
+      "expected": [
+        0,
+        1073741824,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        2147483648,
+        2147483648,
+        0
+      ],
+      "case": "clawback_set_only_irreversible",
+      "expected": [
+        2147483648,
+        2147483648,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tesSUCCESS",
+        "tecNO_DELEGATE_PERMISSION",
+        "tecNO_DELEGATE_PERMISSION",
+        "tecNO_DELEGATE_PERMISSION",
+        "tesSUCCESS"
+      ],
+      "case": "check_permission_delegate_flags",
+      "expected": [
+        "tesSUCCESS",
+        "tecNO_DELEGATE_PERMISSION",
+        "tecNO_DELEGATE_PERMISSION",
+        "tecNO_DELEGATE_PERMISSION",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecNO_DELEGATE_PERMISSION",
+        "tesSUCCESS",
+        "tecNO_DELEGATE_PERMISSION",
+        "tesSUCCESS"
+      ],
+      "case": "check_permission_granular_fields",
+      "expected": [
+        "tecNO_DELEGATE_PERMISSION",
+        "tesSUCCESS",
+        "tecNO_DELEGATE_PERMISSION",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecNO_DELEGATE_PERMISSION",
+        "tecNO_DELEGATE_PERMISSION",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "case": "check_permission_always_blocked_and_ignored",
+      "expected": [
+        "tecNO_DELEGATE_PERMISSION",
+        "tecNO_DELEGATE_PERMISSION",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "terNO_ACCOUNT",
+        "tecOWNERS",
+        "terOWNERS",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "case": "preclaim_no_account_and_requireauth_owners",
+      "expected": [
+        "terNO_ACCOUNT",
+        "tecOWNERS",
+        "terOWNERS",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecNO_PERMISSION",
+        "tecOWNERS",
+        "tecNO_PERMISSION",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "case": "preclaim_clawback_order",
+      "expected": [
+        "tecNO_PERMISSION",
+        "tecOWNERS",
+        "tecNO_PERMISSION",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          "tecNEED_MASTER_KEY",
+          0,
+          "old"
+        ],
+        [
+          "tecNEED_MASTER_KEY",
+          0
+        ]
+      ],
+      "case": "doapply_branch_order_partial",
+      "expected": [
+        [
+          "tecNEED_MASTER_KEY",
+          0,
+          "old"
+        ],
+        [
+          "tecNEED_MASTER_KEY",
+          0
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tesSUCCESS",
+        16777216,
+        "x.io",
+        1500000000,
+        5
+      ],
+      "case": "field_updates_combined_success",
+      "expected": [
+        "tesSUCCESS",
+        16777216,
+        "x.io",
+        1500000000,
+        5
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        {},
+        0
+      ],
+      "case": "ignored_template_fields",
+      "expected": [
+        {},
+        0
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecNO_ALTERNATIVE_KEY",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "case": "regular_key_interaction",
+      "expected": [
+        "tecNO_ALTERNATIVE_KEY",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecDST_TAG_NEEDED",
+        "tesSUCCESS",
+        "tecNO_PERMISSION",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "case": "account_delete_destination_and_signer",
+      "expected": [
+        "tecDST_TAG_NEEDED",
+        "tesSUCCESS",
+        "tecNO_PERMISSION",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        "tesSUCCESS",
+        "tesSUCCESS",
+        0,
+        {}
+      ],
+      "case": "lifecycle_full",
+      "expected": [
+        "tesSUCCESS",
+        "tesSUCCESS",
+        0,
+        {}
+      ],
+      "pass": true
+    },
+    {
+      "actual": [
+        -398,
+        -396,
+        -299,
+        -280,
+        -276,
+        -269,
+        -192,
+        -96,
+        -93,
+        0,
+        124,
+        130,
+        132,
+        139,
+        142,
+        143,
+        151,
+        198
+      ],
+      "case": "exact_result_codes",
+      "expected": [
+        -398,
+        -396,
+        -299,
+        -280,
+        -276,
+        -269,
+        -192,
+        -96,
+        -93,
+        0,
+        124,
+        130,
+        132,
+        139,
+        142,
+        143,
+        151,
+        198
+      ],
+      "pass": true
+    },
+    {
+      "actual": "752c968fac8495bb0d2aa9b432e63dbb7b6ce04d70898722d48c1dff30c75e44",
+      "case": "constants_canonical_sha256_full",
+      "expected": "752c968fac8495bb0d2aa9b432e63dbb7b6ce04d70898722d48c1dff30c75e44",
+      "pass": true
+    }
+  ],
+  "constants_canonical_sha256": "752c968fac8495bb0d2aa9b432e63dbb7b6ce04d70898722d48c1dff30c75e44",
+  "overall_pass": true,
+  "pinned_commit": "0085a1ff885d6a446369cf73a4430f75af22be55"
+}
